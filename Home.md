@@ -15,3 +15,8 @@ Welcome to the pubtrends wiki!
 * Change Load Balancer HTTP listener to forwarding to the group http (disable HTTP -> HTTPS forwarding)
 * Update let's encrypt certificates using certbot with launching server on port 80
 * Update certificate on AWS
+
+# Configure Google search
+
+* Google Search console requires SPF record to be added to go daddy or route53 in this case: https://aws.amazon.com/premiumsupport/knowledge-center/spf-record-mail-provider/
+* Added robots.txt and sitemap.xml with Flask
