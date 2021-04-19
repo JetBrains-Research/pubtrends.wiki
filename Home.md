@@ -14,7 +14,7 @@ Welcome to the pubtrends wiki!
 
 * Change Load Balancer HTTP listener to forwarding to the group http (disable HTTP -> HTTPS forwarding)
 * Update let's encrypt certificates using certbot with launching server on port 80
-* Update certificate on AWS
+* Update certificate on AWS: `sudo certbot certonly --standalone`
 
 # Configure Google search
 
