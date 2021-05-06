@@ -1,6 +1,4 @@
-Welcome to the pubtrends wiki!
-
-
+Welcome to the pubtrends configuration wiki!
 
 # Domain configuration
 
@@ -13,9 +11,13 @@ Welcome to the pubtrends wiki!
 * Godaddy is configured to use AWS route p53 name servers for domain resolving.
 
 # Updating SSL certificate
-* Change Load Balancer HTTP listener to forwarding to the group http (disable HTTP -> HTTPS forwarding)
+* Disable HTTP -> HTTPS forwarding in Load Balancer Listeners
+* Add Listener for HTTP to http forwarding for `certbot`
 * Update let's encrypt certificates using certbot with launching server on port 80: `sudo certbot certonly --standalone`
+* Copy files `/etc/letsencrypt/live/pubtrends.net/*` to `~/.pubtrends/ssl`
+* Launch the service with docker-compose, check that certs are available for Docker
 * Update certificate on AWS
+* Restore HTTP -> HTTPS forwarding in Listeners
 
 # Google search configuration
 * Google Search console [requires](https://aws.amazon.com/premiumsupport/knowledge-center/spf-record-mail-provider/) SPF record to be added to Godaddy or route53
