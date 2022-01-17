@@ -1,11 +1,16 @@
 Welcome to the pubtrends configuration wiki!
 
 # Domain configuration
-* Сonfigured Godaddy with AWS by the [instructions](https://medium.com/quick-code/setting-up-godaddy-domain-and-aws-route-53-with-elastic-beanstalk-within-15-minutes-a0276ff4ea6e) (route53 hosted zone and Godaddy DNS).
+* Сonfigured Godaddy with AWS by the [instructions](https://medium.com/quick-code/setting-up-godaddy-domain-and-aws-route-53-with-elastic-beanstalk-within-15-minutes-a0276ff4ea6e) (route53 hosted zone and Godaddy DNS)
 
 # SSL certificate
 * HTTPS certificate is issued for pubtrends.net by [let’s encrypt](https://certbot.eff.org/lets-encrypt/ubuntubionic-other)
-* Nginx is [configured](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-20-04) to serve https traffic 
+* Nginx is [configured](https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/) with certbot to serve https traffic 
+* Use crontab to renew certificates automatically
+* Configure nginx to proxy traffic to port 8888
+
+
+
 
 # Google search configuration
 * Google Search console [requires](https://aws.amazon.com/premiumsupport/knowledge-center/spf-record-mail-provider/) SPF record to be added to Godaddy or route53
